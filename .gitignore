@@ -1,0 +1,13 @@
+*.pdf
+.DS_Store
+ignore/
+ref/
+!Versions/*.pdf
+
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
